@@ -2,7 +2,7 @@
 
 KeyfinceApps mağazasının **herkese açık** dosya dağıtım (CDN) deposu. GitHub Pages üzerinden yayınlanır:
 
-- CDN adresi: `https://ciftklik.github.io/keyfinceapps-cdn`
+- CDN adresi: `https://cdn.ciftklik.net/keyfinceapps-cdn`
 - Yayın kaynağı: `main` dalı, kök klasör (`/`)
 - `.nojekyll` dosyası Jekyll işlemesini kapatır; dosyalar olduğu gibi servis edilir.
 
