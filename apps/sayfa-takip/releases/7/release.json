@@ -5,12 +5,12 @@
   "version_code": 7,
   "version_name": "7.0",
   "tag": "v7.0",
-  "changelog": "SayfaTakip'in ilk KeyfinceApps sürümü.\n\n- Web sayfalarındaki alanları görsel olarak seçip takip etme\n- Fiyat, stok ve metin değişikliklerinde bildirim\n- CSS, XPath, Regex ve JSON Path seçicileri\n- Ana ekran widget'ı ve değişiklik geçmişi",
-  "published_at": "2026-12-27T13:49:13.000Z",
+  "changelog": "v7.0 (kod 7) yayınlandı.",
+  "published_at": "2026-12-27T14:09:36.335Z",
   "min_sdk": 24,
   "target_sdk": 37,
   "apk_path": "releases/7/app.apk",
   "apk_size": 15979884,
-  "apk_sha256": "af53b23790fecdfc5bc3b3fcc654557e72b86240d48b2441b4a07506a5dba7ad",
+  "apk_sha256": "7f8a9a06e74b63874108c565341623685766eb7cc1047ad81b53705bbe179ac8",
   "release_url": "https://github.com/ciftklik/SayfaTakipMobil/releases/tag/v7.0"
 }
