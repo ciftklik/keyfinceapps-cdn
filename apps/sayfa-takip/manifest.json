@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "app": {
+    "name": "SayfaTakip",
+    "summary": "Web sayfalarındaki fiyat, stok ve metin değişikliklerini görsel olarak seçip takip edin; değişiklikte anında bildirim alın.",
+    "description": "SayfaTakip, web sayfalarındaki belirli alanları görsel olarak seçip takip etmenizi sağlayan yerel bir Android uygulamasıdır. Fiyat, stok, duyuru veya herhangi bir metin değiştiğinde telefonunuza bildirim gönderir.\n\n• Görsel seçici: Sayfayı uygulama içinde açın, takip etmek istediğiniz alana dokunun; CSS seçicisi otomatik oluşturulsun.\n• Farklı sayfa yapıları: Statik HTML, JavaScript ile yüklenen sayfalar ve JSON yanıtları (JSON Path) desteklenir.\n• Gelişmiş seçiciler: CSS, XPath, Regex ve JSON Path ile ince ayar; kaydetmeden önce canlı doğrulama ve seçici test aracı.\n• Esnek bildirimler: Yalnızca içerik değiştiğinde, alan kaybolduğunda veya yeniden göründüğünde uyarı; büyük/küçük harf duyarsız karşılaştırma.\n• Kontrol sıklığı ve pil dostu arka plan: Tüm takipler tek bir WorkManager görevinde çalışır; yalnızca Wi-Fi üzerinden kontrol, istek başlıkları, çerezler ve özel HTTP yöntemi desteklenir.\n• Geçmiş: Her kontrolde kaydedilen değerler ve değişiklik farkları zaman çizelgesinde görüntülenir.\n• Ana ekran widget'ı: Takiplerinizi tema, saydamlık ve içerik seçenekleriyle ana ekrandan izleyin.\n• Gizlilik: Takipleriniz ve geçmişiniz cihazınızda saklanır; hesap oluşturmanız gerekmez.\n\nSayfaTakip, KeyfinceApps üzerinden yayınlanan bir Android uygulamasıdır.",
+    "category": "Araçlar",
+    "developer": "KeyfinceApps",
+    "package_name": "com.aistudio.sayfatakip.wtrkzp",
+    "source_repo": "ciftklik/SayfaTakipMobil",
+    "icon_path": "assets/icon.png",
+    "banner_path": "assets/banner.png"
+  },
+  "releases": [
+    {
+      "version_code": 7,
+      "version_name": "7.0",
+      "tag": "v7.0",
+      "changelog": "SayfaTakip'in ilk KeyfinceApps sürümü.\n\n- Web sayfalarındaki alanları görsel olarak seçip takip etme\n- Fiyat, stok ve metin değişikliklerinde bildirim\n- CSS, XPath, Regex ve JSON Path seçicileri\n- Ana ekran widget'ı ve değişiklik geçmişi",
+      "published_at": "2026-12-27T13:49:13.000Z",
+      "min_sdk": 0,
+      "target_sdk": 37,
+      "apk_path": "releases/7/app.apk",
+      "apk_size": 15979884,
+      "apk_sha256": "af53b23790fecdfc5bc3b3fcc654557e72b86240d48b2441b4a07506a5dba7ad",
+      "release_url": "https://github.com/ciftklik/SayfaTakipMobil/releases/tag/v7.0"
+    }
+  ]
+}
