@@ -7,7 +7,7 @@
   "tag": "v7.0",
   "changelog": "SayfaTakip'in ilk KeyfinceApps sürümü.\n\n- Web sayfalarındaki alanları görsel olarak seçip takip etme\n- Fiyat, stok ve metin değişikliklerinde bildirim\n- CSS, XPath, Regex ve JSON Path seçicileri\n- Ana ekran widget'ı ve değişiklik geçmişi",
   "published_at": "2026-12-27T13:49:13.000Z",
-  "min_sdk": 0,
+  "min_sdk": 24,
   "target_sdk": 37,
   "apk_path": "releases/7/app.apk",
   "apk_size": 15979884,
